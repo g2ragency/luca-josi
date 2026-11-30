@@ -79,17 +79,30 @@ function Freccia({ className }: { className: string }) {
  * `group`). Stessa animazione e stessi tempi di `TestoPulsante`, ma in orizzontale: la
  * freccia esce nella direzione in cui punta e una copia rientra dal lato opposto.
  * Per la freccia a sinistra si specchia tutto il cerchio, movimento compreso.
+ * `disattivata` (es. carosello già all'inizio o alla fine): cerchio grigio chiaro, fermo.
  */
-export function ArrowCircle({ direzione = "destra" }: { direzione?: "destra" | "sinistra" }) {
+export function ArrowCircle({
+  direzione = "destra",
+  disattivata = false,
+}: {
+  direzione?: "destra" | "sinistra";
+  disattivata?: boolean;
+}) {
   return (
     <span
       aria-hidden="true"
-      className={`relative block size-[45px] shrink-0 overflow-hidden rounded-full bg-black transition-colors duration-300 group-hover:bg-grey-scuro group-focus-visible:bg-grey-scuro ${
-        direzione === "sinistra" ? "-scale-x-100" : ""
-      }`}
+      className={`relative block size-[45px] shrink-0 overflow-hidden rounded-full transition-colors duration-300 ${
+        disattivata ? "bg-grey" : "bg-black group-hover:bg-grey-scuro group-focus-visible:bg-grey-scuro"
+      } ${direzione === "sinistra" ? "-scale-x-100" : ""}`}
     >
-      <Freccia className="transition-transform delay-[150ms] duration-[260ms] ease-[cubic-bezier(0.2,0.9,0.3,1)] group-hover:delay-0 group-hover:duration-200 group-hover:ease-[cubic-bezier(0.5,0,0.75,0)] motion-safe:group-hover:translate-x-full" />
-      <Freccia className="-translate-x-full transition-transform duration-200 ease-[cubic-bezier(0.5,0,0.75,0)] group-hover:translate-x-0 group-hover:delay-[150ms] group-hover:duration-[260ms] group-hover:ease-[cubic-bezier(0.2,0.9,0.3,1)] motion-reduce:hidden" />
+      {disattivata ? (
+        <Freccia className="" />
+      ) : (
+        <>
+          <Freccia className="transition-transform delay-[150ms] duration-[260ms] ease-[cubic-bezier(0.2,0.9,0.3,1)] group-hover:delay-0 group-hover:duration-200 group-hover:ease-[cubic-bezier(0.5,0,0.75,0)] motion-safe:group-hover:translate-x-full" />
+          <Freccia className="-translate-x-full transition-transform duration-200 ease-[cubic-bezier(0.5,0,0.75,0)] group-hover:translate-x-0 group-hover:delay-[150ms] group-hover:duration-[260ms] group-hover:ease-[cubic-bezier(0.2,0.9,0.3,1)] motion-reduce:hidden" />
+        </>
+      )}
     </span>
   );
 }

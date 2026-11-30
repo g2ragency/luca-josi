@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ParlanoDiMe } from "@/components/chi-sono/ParlanoDiMe";
 import { Percorso } from "@/components/chi-sono/Percorso";
 import { Ricordi } from "@/components/chi-sono/Ricordi";
 import { Valori } from "@/components/chi-sono/Valori";
@@ -31,9 +32,11 @@ export default function ChiSono() {
       <Valori />
 
       {/* Segnaposto della foto grande (in Figma: "Foto rappresentativa Luca"). */}
-      <div className="mx-4 mt-16 mb-20 flex aspect-[1344/726] items-center justify-center rounded-[5px] bg-grey/87 text-h5 md:mx-12 md:mt-[100px] md:mb-[110px]">
+      <div className="mx-4 mt-16 flex aspect-[1344/726] items-center justify-center rounded-[5px] bg-grey/87 text-h5 md:mx-12 md:mt-[100px]">
         Foto rappresentativa Luca
       </div>
+
+      <ParlanoDiMe />
     </>
   );
 }
