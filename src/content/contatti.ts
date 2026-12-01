@@ -1,7 +1,7 @@
 /**
  * Contatti, link del footer e foto della newsletter.
  * DA COMPLETARE: indirizzo del profilo LinkedIn (finché è `null` "LinkedIn" resta testo
- * senza link), pagine legali (privacy, cookie, termini: non esistono ancora) e foto vere
+ * senza link), pagine legali (privacy e cookie: non esistono ancora) e foto vere
  * della fila nella sezione newsletter (aggiungere `src`).
  */
 
@@ -30,5 +30,4 @@ export const linkSito = [
 export const linkLegali: { href?: string; label: string }[] = [
   { label: "Privacy Policy" },
   { label: "Cookie Policy" },
-  { label: "Termini e Condizioni" },
 ];
