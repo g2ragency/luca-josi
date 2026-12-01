@@ -312,10 +312,11 @@ export function Ricordi() {
           </span>
         </div>
 
+        {/* Su mobile niente pulsante Contatti: in basso restano lettore e barra degli anni. */}
         <TransitionLink
           href="/contatti"
           aria-label="Contatti"
-          className="group flex items-center gap-5 justify-self-end"
+          className="group hidden items-center gap-5 justify-self-end md:flex"
         >
           <span className="hidden lg:inline">Contatti</span>
           <ArrowCircle />
