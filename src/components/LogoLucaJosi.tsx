@@ -9,8 +9,18 @@ export const SPOSTAMENTO_J = -191.1;
 export const FRAZIONE_INIZIALI = 108 / 452.5;
 
 export function LogoLucaJosi({ className = "" }: { className?: string }) {
+  // Le lettere tonde (u, c, a, o, s) scendono fino al bordo inferiore del viewBox: con
+  // `overflow="visible"` i pixel sfumati sotto il bordo non vengono tagliati (a 127px di
+  // larghezza il fondo delle lettere sembrava mozzato).
   return (
-    <svg viewBox="733.7 497.8 452.5 85" fill="currentColor" role="img" aria-label="Luca Josi" className={className}>
+    <svg
+      viewBox="733.7 497.8 452.5 85"
+      overflow="visible"
+      fill="currentColor"
+      role="img"
+      aria-label="Luca Josi"
+      className={className}
+    >
       <path data-logo-l d="M749.6,497.8v61.7c0,3.3,2.7,6,6,6h24.2v15.8h-29.1c-9.4,0-17-7.6-17-17v-66.5h15.8Z" />
       <g data-logo-uca>
         <path d="M828.2,520.7h14.8v60.5h-14.3v-8.8c-2.1,3.1-4.8,5.6-8,7.4-3.2,1.8-6.9,2.8-11,2.8s-7.9-.8-11.1-2.5-5.6-4.1-7.4-7.4c-1.8-3.3-2.6-7.3-2.6-12v-40.1h14.8v37.6c0,3.8.9,6.7,2.8,8.6,1.9,1.9,4.7,2.9,8.6,2.9s4.4-.5,6.5-1.6c2.1-1.1,3.8-2.8,5-5,1.3-2.3,1.9-5.1,1.9-8.6v-33.9Z" />

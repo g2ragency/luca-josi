@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import { useLayoutEffect, useRef, type ReactNode } from "react";
+import { LogoLucaJosi } from "@/components/LogoLucaJosi";
 import { TransitionLink } from "@/components/PageTransition";
 import { linkedin, linkLegali, linkSito } from "@/content/contatti";
 import { gsap, ScrollTrigger } from "@/lib/gsap";
@@ -68,14 +68,8 @@ export function Footer() {
   return (
     <footer ref={rootRef} className="relative overflow-hidden bg-black text-white">
       <div data-footer-contenuto className="px-4 pt-16 pb-10 md:px-12 md:pt-[100px] md:pb-[39px]">
-        <Image
-          src="/brand/logo-luca-josi-bianco.svg"
-          alt="Luca Josi"
-          width={1344}
-          height={252}
-          unoptimized
-          className="h-auto w-full"
-        />
+        {/* Logo inline (come nella navbar): il file SVG come immagine taglierebbe il fondo delle lettere tonde. */}
+        <LogoLucaJosi className="block h-auto w-full" />
 
         <div className="mt-16 grid grid-cols-2 gap-x-6 gap-y-10 md:mt-[203px] md:grid-cols-[342fr_798fr_204fr] md:gap-0">
           <Colonna titolo="Sito">
