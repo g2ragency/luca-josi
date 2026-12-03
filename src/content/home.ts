@@ -1,19 +1,19 @@
 /**
- * Contenuti della home. Testi segnaposto di Figma, da sostituire con quelli definitivi.
+ * Contenuti della home.
  * Progetti, pubblicazioni e articoli vengono dai rispettivi file (i primi dell'elenco).
  */
 
-export const titoloApertura = "Qui inserire il titolo descrittivo per la pagina home page del sitoweb";
+export const titoloApertura = "Trent’anni nel punto d’incontro tra media, brand, cultura e creatività";
 
 export const testoChiSono =
-  "UVP o altro testo lorem ipsum dolor sit amet to consectetuer adipiscing elit lommodo ligula eget dolor massa cum sociis nato amet sunto to";
+  "Dalla politica alla televisione con Einstein Multimedia, da TIM a Meta Europe Production: trent’anni tra media, brand e cultura.";
 
 /** Foto del carosello che scorre in orizzontale (Figma: 432×576). Aggiungere `src`. */
 export const fotoCarosello: { src?: string; alt: string }[] = Array.from({ length: 6 }, (_, i) => ({
   alt: `Foto ${i + 1} di Luca Josi`,
 }));
 
-export const titoloClienti = "Lorem ipsum dolor sit amet sunto consectetuer adipiscing elit";
+export const titoloClienti = "Aziende, broadcaster e istituzioni con cui ho collaborato";
 
 /**
  * Loghi dei clienti su due file che scorrono in versi opposti. Senza `logo` il riquadro
@@ -34,10 +34,10 @@ export const clienti: Cliente[][] = [
   ],
 ];
 
-export const titoloPortfolio = "Lorem ipsum dolor sit amet sunto consectetuer adipiscing elit";
+export const titoloPortfolio = "Una selezione di programmi televisivi, campagne ed eventi";
 
 export const testoPubblicazioni =
-  "Libri e pubblicazioni lorem ipsum dolor sit amet to consectetuer adipiscing elit lommodo ligula eget dolor massa cum sociis nato amet sunto to";
+  "Un libro sui cinque anni alla guida della comunicazione di TIM e un romanzo storico sulla Venezia del Cinquecento, con Allegra Scattaglia.";
 
 export const testoArticoli =
-  "Articoli lorem ipsum dolor sit amet to consectetuer adipiscing elit lommodo ligula eget dolor massa cum sociis nato amet sunto to";
+  "Articoli, interviste e interventi su politica, televisione e comunicazione";
