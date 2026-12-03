@@ -9,8 +9,8 @@ export default function Articoli() {
   return (
     <>
       <PageTitle>
-        Qui inserire la descrizione per la sezione relativa alle news, articoli, pensieri e
-        approfondimenti
+        Articoli, interviste, partecipazioni TV e talk su politica, media, comunicazione e
+        immaginario
       </PageTitle>
       <ArticoliElenco articoli={articoli} categorie={categorie} />
     </>
