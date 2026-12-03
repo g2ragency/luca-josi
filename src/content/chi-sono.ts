@@ -1,6 +1,7 @@
 /**
- * Contenuti della pagina Chi sono. I testi segnaposto ("Lorem ipsum", "Qui titolo valore")
- * vengono da Figma e vanno sostituiti con quelli definitivi.
+ * Contenuti della pagina Chi sono. Titolo, metodo e valori sono definitivi; le tappe del
+ * percorso (date e ruoli da confermare), i ricordi con i brani e "Parlano di me" sono
+ * ancora da completare.
  */
 
 export type TappaPercorso = { periodo: string; azienda: string; ruolo: string };
@@ -58,19 +59,39 @@ export function nomeBrano(brano: Brano) {
   return brano.artista ? `${brano.artista} — ${brano.titolo}` : brano.titolo;
 }
 
+/** Sezione "Metodo": testo grande prima dei quattro valori. */
 export const introduzione =
-  "Lorem ipsum dolor sit amet sunto consectetuer adipiscing elit lommodo ligula eget dolor. Aenean massa cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mu rutrum etiam ultricies nisi vel augue. Curabitur est ullamcorper ultricies nisi. Nam eget dui";
+  "Il mio metodo di lavoro parte dall’immaginario: canzoni, cinema, televisione e cultura popolare, il patrimonio da cui nascono le idee. Una visione maturata tra politica, giornalismo, produzione televisiva e direzione di brand e comunicazione.";
 
 export type Valore = { etichetta: string; titolo: string; testo: string };
 
-const testoValore =
-  "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. Donec pede justo, fringilla vel, aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium. Integer tincidunt. Cras dapibus. Vivamus elementum semper nisi. Aenean vulputate eleifend tellus. Aenean leo ligula, porttitor eu, consequat";
-
-export const valori: Valore[] = Array.from({ length: 4 }, () => ({
-  etichetta: "Qui titolo valore",
-  titolo: "Titolo descrittivo del primo valore",
-  testo: testoValore,
-}));
+/** I quattro punti del metodo (il numero accanto all'etichetta lo mette la pagina). */
+export const valori: Valore[] = [
+  {
+    etichetta: "L’immaginario",
+    titolo: "La comunicazione passa dal racconto",
+    testo:
+      "Una comunicazione efficace passa dal racconto e dalla capacità di inserirsi nella cultura popolare. Per questo le mie campagne partono da figure e riferimenti che il pubblico riconosce subito: la voce di Mina, Star Wars, i supereroi Marvel, la tribù del calcio e la danza di Sven Otten.",
+  },
+  {
+    etichetta: "I linguaggi",
+    titolo: "Contaminare linguaggi e format",
+    testo:
+      "Vengo da esperienze diverse: la politica, come segretario nazionale dei giovani socialisti; il giornalismo; la produzione televisiva con Einstein Multimedia; la direzione di brand e comunicazione in una grande azienda. Ognuna ha un proprio linguaggio, ed è fondamentale farli dialogare tra loro. Alla pubblicità e alla comunicazione d’impresa applico i ritmi e i format dell’intrattenimento televisivo. Una campagna si costruisce così come un programma, con una struttura, dei personaggi e un appuntamento con chi la guarda.",
+  },
+  {
+    etichetta: "La cultura",
+    titolo: "La cultura come leva per il marchio",
+    testo:
+      "La comunicazione di un brand è una forma di logistica emotiva: portare e diffondere la possibilità di comunicare e riconoscersi in qualcosa di comune. Investire nella cultura ha la stessa funzione. La cultura dà profondità alla comunicazione: offre riferimenti autorevoli, contenuti da raccontare e un contesto che rende un messaggio più credibile e duraturo. Un progetto culturale diventa così parte delle attività di comunicazione. È accaduto con il restauro del Mausoleo di Augusto a Roma, seguito per Fondazione TIM, che ha dato al marchio un racconto di valore.",
+  },
+  {
+    etichetta: "Le idee",
+    titolo: "Le idee contano più della tecnica",
+    testo:
+      "Ogni epoca avanza grazie alla tecnica, e l’innovazione va accolta con curiosità. Le idee, però, hanno un tempo proprio: nascono dalla competenza, dallo studio e dall’esperienza accumulata negli anni. Sulla mia scrivania tengo alcuni fossili vecchi di milioni di anni: ricordano che le cose importanti richiedono tempi lunghi e uno sguardo ampio. È questo sguardo a dare valore agli strumenti, orientandoli verso ciò che conta davvero. Ogni problema è una soluzione timida che aspetta di essere trovata: il compito di un’idea è riconoscerla e darle forma.",
+  },
+];
 
 /**
  * "Parlano di me": testimonianze in un carosello orizzontale. Nella card c'è un estratto
