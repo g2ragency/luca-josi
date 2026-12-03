@@ -9,8 +9,8 @@ export default function Portfolio() {
   return (
     <>
       <PageTitle>
-        Qui inserire il titolo descrittivo della sezione portfolio dove si raccolgono tutti i
-        diversi lavori
+        Programmi televisivi, campagne, eventi e progetti culturali per broadcaster, aziende e
+        istituzioni
       </PageTitle>
       <PortfolioGrid progetti={progetti} categorie={categorie} />
     </>
