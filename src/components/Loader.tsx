@@ -104,16 +104,16 @@ export function Loader() {
       className="fixed inset-0 z-[100] flex items-center justify-center bg-black"
     >
       {/* viewBox ritagliato sui tratti della tavola 1440×700 di Illustrator, più 12 di margine
-          per lo spessore del tratto (24, firma "Bold"). Larga 280px (su schermi stretti al
-          massimo metà schermo). */}
+          per lo spessore del tratto (24, firma "Bold"). Larga 420px (su schermi stretti al
+          massimo il 70% dello schermo). */}
       <svg
         ref={signatureRef}
-        width="280"
-        height="149.9"
+        width="420"
+        height="224.8"
         viewBox="224 88 981 525"
         fill="none"
         overflow="visible"
-        className="invisible h-auto max-w-[50vw] opacity-0"
+        className="invisible h-auto max-w-[70vw] opacity-0"
       >
         {/* Tratti nell'ordine in cui si scrivono (nel file la "u" viene dopo "ca"). */}
         <g stroke="white" strokeWidth="24" strokeLinecap="round" strokeLinejoin="round">
