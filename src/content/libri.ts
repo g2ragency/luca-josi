@@ -1,6 +1,7 @@
 /**
- * Pubblicazioni (libri, pubblicazioni, prefazioni…). ESEMPI: titoli, editori ed etichette
- * presi da Figma, descrizioni segnaposto. Immagini: c'è solo la foto de "Il lustro del
+ * Pubblicazioni (libri, pubblicazioni, prefazioni…). "Il lustro del lustro" e "Venetians"
+ * hanno i testi definitivi; le altre sono ESEMPI di Figma (titoli, editori, etichette e
+ * descrizioni segnaposto). Immagini: c'è solo la foto de "Il lustro del
  * lustro" (dal file Figma); per le altre aggiungere `copertina` (elenco e, se manca `hero`,
  * immagine grande della pagina), opzionalmente `hero` e le foto della `galleria`.
  * L'ordine dell'array è l'ordine nell'elenco e in "Pubblicazione precedente/successiva".
@@ -54,8 +55,15 @@ function esempio(slug: string, editore: string, titolo: string, tipo: TipoLibro,
 export const libri: Libro[] = [
   esempio("il-lustro-del-lustro", "Rizzoli", "Il lustro del lustro", "libro", {
     copertina: "/pubblicazioni/il-lustro-del-lustro.jpg",
+    descrizioneTitolo: "Cinque anni, un lustro",
+    descrizione:
+      "Il lustro del lustro racconta i cinque anni trascorsi alla guida di brand, comunicazione e media entertainment di TIM, dal 2016 al 2021. Il titolo gioca su un doppio significato: il lustro come periodo di cinque anni e il lustro come lucentezza, la reputazione che un marchio costruisce campagna dopo campagna. Nelle 240 pagine illustrate del volume, pubblicato da Rizzoli nel 2024, ripercorro i progetti realizzati con alcuni dei protagonisti più riconoscibili dell’immaginario italiano e internazionale, da Mina a Topolino, da Star Wars al Festival di Sanremo, e racconto come sono nate le idee.",
   }),
-  esempio("venetians-il-segreto-dellarsenale", "Sonzogno", "Venetians — Il segreto dell’Arsenale", "libro"),
+  esempio("venetians-il-segreto-dellarsenale", "Sonzogno", "Venetians. Il segreto dell’Arsenale", "libro", {
+    descrizioneTitolo: "Bragadin, prima del mito",
+    descrizione:
+      "Venetians. Il segreto dell’Arsenale è un romanzo storico scritto con Allegra Scattaglia e pubblicato da Sonzogno nel 2026. La storia si apre nella Venezia del 1540, all’apice del suo splendore e sotto la crescente minaccia dell’Impero ottomano. Il protagonista è Marcantonio Bragadin, politico e militare della Repubblica passato alla storia come il martire di Famagosta, e mio antenato per parte di madre: l’ho conosciuto da bambino, nei racconti di mia nonna. Tra intrighi di potere, segreti e la vita dell’Arsenale, il romanzo racconta la sua storia prima della leggenda.",
+  }),
   esempio("pubblicazione-1", "Casa Editrice", "Nome pubblicazione", "pubblicazione"),
   esempio("prefazione-1", "Casa Editrice", "Nome pubblicazione", "altro", { etichetta: "Prefazione" }),
   esempio("altro-1", "Casa Editrice", "Nome pubblicazione", "altro"),
