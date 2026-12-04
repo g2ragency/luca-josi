@@ -12,7 +12,8 @@ const SPAZIO = 24;
 
 /**
  * Sezione "Parlano di me" di Chi sono (Figma): titolo come le sezioni della home, poi le
- * testimonianze in fila (tre intere e la quarta che esce dal bordo destro). Si scorrono con
+ * testimonianze in fila (318px: quattro intere e la quinta che esce dal bordo destro; nome
+ * h5, testo in stile body). Si scorrono con
  * le frecce sotto (grigie quando non si può andare oltre), con trackpad o touch.
  * "Leggi di più" apre il popup con anno, nome e testo completo (Figma: "DICONO DI ME").
  */
@@ -62,22 +63,22 @@ export function ParlanoDiMe() {
       <ul
         ref={filaRef}
         data-lenis-prevent-horizontal
-        className="mt-12 flex snap-x snap-mandatory scroll-px-4 gap-6 overflow-x-auto px-4 [clip-path:inset(0_0_0_16px)] [scrollbar-width:none] md:mt-[75px] md:scroll-px-12 md:px-12 md:[clip-path:inset(0_0_0_48px)] [&::-webkit-scrollbar]:hidden"
+        className="mt-12 flex snap-x snap-mandatory scroll-px-4 gap-6 overflow-x-auto px-4 [clip-path:inset(0_0_0_16px)] [scrollbar-width:none] md:mt-[69px] md:scroll-px-12 md:px-12 md:[clip-path:inset(0_0_0_48px)] [&::-webkit-scrollbar]:hidden"
       >
         {testimonianze.map((t, i) => (
           <li
             key={i}
-            className="w-[82%] shrink-0 snap-start md:w-[calc((100%_-_24px)/2)] lg:w-[calc((100%_-_48px)/3)]"
+            className="w-[82%] shrink-0 snap-start md:w-[calc((100%_-_24px)/2)] lg:w-[calc((100%_-_48px)/3)] xl:w-[calc((100%_-_72px)/4)]"
           >
-            <h3 className="text-h4">{t.nome}</h3>
-            <p className="mt-[13px] line-clamp-6 text-[20px] leading-[28px] font-semibold text-grey-testi md:text-[22px] md:leading-[30px]">
+            <h3 className="text-h5">{t.nome}</h3>
+            <p className="mt-[13px] line-clamp-6 text-body text-grey-testi">
               {t.estratto}
             </p>
             <button
               type="button"
               aria-haspopup="dialog"
               onClick={() => setAperta(i)}
-              className={`mt-[19px] ${classePulsante}`}
+              className={`mt-[13px] ${classePulsante}`}
             >
               <TestoPulsante>Leggi di più</TestoPulsante>
             </button>
@@ -85,7 +86,7 @@ export function ParlanoDiMe() {
         ))}
       </ul>
 
-      <div className="mt-12 flex justify-center gap-6 md:mt-[79px]">
+      <div className="mt-12 flex justify-center gap-6 md:mt-[115px]">
         <button
           type="button"
           aria-label="Testimonianze precedenti"
